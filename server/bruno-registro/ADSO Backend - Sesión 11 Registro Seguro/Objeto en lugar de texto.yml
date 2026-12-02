@@ -1,0 +1,24 @@
+info:
+  name: Objeto en lugar de texto
+  type: http
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/auth/register"
+  body:
+    type: json
+    data: |-
+      {
+        "email": "operador.s11@example.com",
+        "password": {
+          "$gt": ""
+        }
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true

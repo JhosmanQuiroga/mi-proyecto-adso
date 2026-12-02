@@ -1,0 +1,10 @@
+opencollection: 1.0.0
+
+info:
+  name: ADSO Backend - Sesión 11 Registro Seguro
+bundled: false
+extensions:
+  bruno:
+    ignore:
+      - node_modules
+      - .git

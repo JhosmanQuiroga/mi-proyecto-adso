@@ -1,0 +1,24 @@
+info:
+  name: Intento de registrarse como admin
+  type: http
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/auth/register"
+  body:
+    type: json
+    data: |-
+      {
+        "email": "intruso.s11@example.com",
+        "password": "Clave2026segura",
+        "role": "admin",
+        "is_verified": true
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true
