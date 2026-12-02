@@ -12,6 +12,7 @@ import { config } from './environment.js';
 
 const { Pool } = pg;
 
+
 // Defensa contra inyección NoSQL (Sesión 10), segunda capa tras validar en el controlador:
 // - sanitizeFilter: si un filtro trae un objeto con operadores ($ne, $gt...) donde se
 //   esperaba un valor, Mongoose lo envuelve en $eq: deja de ser operador y, como no es
