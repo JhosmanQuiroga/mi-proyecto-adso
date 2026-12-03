@@ -156,8 +156,6 @@ async function verifyUser(id) {
 
 export const UserRepository = {
   createUser,
-  createUserWithVerificationToken,
-  findByEmail,
-  findById,
+registerPendingUser,
   verifyUser
 };
