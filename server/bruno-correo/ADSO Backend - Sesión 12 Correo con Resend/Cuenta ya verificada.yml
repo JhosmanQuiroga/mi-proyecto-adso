@@ -1,0 +1,22 @@
+info:
+  name: Cuenta ya verificada
+  type: http
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/auth/register"
+  body:
+    type: json
+    data: |-
+      {
+        "email": "delivered+verificada.s12@resend.dev",
+        "password": "IntentoDeTercero2026"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true

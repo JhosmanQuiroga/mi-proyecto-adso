@@ -1,0 +1,22 @@
+info:
+  name: Mismo correo dentro de la ventana
+  type: http
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/auth/register"
+  body:
+    type: json
+    data: |-
+      {
+        "email": "delivered+laura.s12@resend.dev",
+        "password": "OtraClave2026"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true

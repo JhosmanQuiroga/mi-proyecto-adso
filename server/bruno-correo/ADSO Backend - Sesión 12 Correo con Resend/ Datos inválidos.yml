@@ -1,0 +1,18 @@
+info:
+  name: " Datos inválidos"
+  type: http
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/auth/register"
+  body:
+    type: json
+    data: '{ "email": "sin-arroba", "password": "Clave2026segura" }'
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true
